@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+    color: #243247;
+    line-height: 1.5;
+}
+
+/* Caixa central usada em todas as páginas */
+.container {
+    width: 100%;
+    max-width: 460px;
+    padding: 32px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px #24324715;
+    overflow-wrap: anywhere;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 28px;
+}
+
+/* Campos do formulário */
+label {
+    display: block;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    border: 1px solid #8794a6;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #2456b8;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #193e89;
+}
+
+/* Destaque ao navegar pelo teclado */
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #2456b8;
+    outline-offset: 3px;
+}
+
+a {
+    color: #2456b8;
+}
+
+.mensagem {
+    padding: 12px;
+    background-color: #edf3ff;
+    border-left: 4px solid #2456b8;
+    border-radius: 4px;
+}
+
+.mensagem:empty {
+    display: none;
+}
+
+/* ==========================================
+   ESTILO NATALINO (Exclusivo do Painel)
+   ========================================== */
+
+body.tema-natal {
+    /* Fundo suave em tons de pinheiro e neve */
+    background: linear-gradient(135deg, #0f3d26 0%, #1b5e3a 100%);
+}
+
+body.tema-natal .container {
+    border-top: 6px solid #c92a2a; /* Topo vermelho natalino */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+body.tema-natal button {
+    background-color: #c92a2a; /* Botão Sair vermelho */
+}
+
+body.tema-natal button:hover {
+    background-color: #a61e1e;
+}
+
+/* Caixa de Feliz Natal */
+.caixa {
+    width: 100%;
+    max-width: 460px;
+    padding: 28px 32px;
+    background-color: #fffaf0; /* Branco quente (tom de vela/pergaminho) */
+    border: 2px solid #d4af37; /* Borda dourada */
+    border-top: 6px solid #1b5e3a; /* Topo verde pinheiro */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.caixa h2 {
+    margin: 0 0 16px;
+    font-size: 22px;
+    color: #b91c1c;
+}
+
+.img-natal {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #d4af37;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.caixa p {
+    margin: 0;
+    color: #14532d;
+    font-weight: bold;
+    font-size: 15px;
+    line-height: 1.6;
+}
